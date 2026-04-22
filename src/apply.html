@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+@@include('style.html')
+
+<body class="career-single-body">
+    @@include('elements/header-inner.html')
+
+
+    <!-- career single banner area start -->
+    <div class="career-single-banner-area ptb--60 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="career-page-single-banner center-aligh">
+                        <span class="pre">Technology</span>
+                        <h1 class="title">IT Consultant</h1>
+                        <h3 class="title">$1000 - $1200 <span>USD/ Monthly</span></h3>
+                        <div class="single-career-wrapper">
+                            <div class="single">
+                                <h5 class="title">Position</h5>
+                                <span>IT Consultant</span>
+                            </div>
+                            <div class="single">
+                                <h5 class="title">Location</h5>
+                                <span>1860 Hedge Street</span>
+                            </div>
+                            <div class="single">
+                                <h5 class="title">Employment Type</h5>
+                                <span>Full-time</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- career single banner area end -->
+
+    <!-- apply form here -->
+    <div class="apply-form-area-start rts-section-gapTop">
+        <div class="container-contact">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="text-center-title-bg-white">
+                        <h2 class="title">Personal information</h2>
+                        <p>We’d love to hear from you. Please fill out this form.</p>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <div class="apply-job-form">
+                        <form class="contact-form" action="mailer.php" method="post" id="contact-form">
+                            <div class="half-input-wrapper">
+                                <div class="single">
+                                    <label for="name">First name *</label>
+                                    <input type="text" id="name" name="first_name" placeholder="First name" required="">
+                                </div>
+                                <div class="single">
+                                    <label for="last">Last name</label>
+                                    <input type="text" id="last" name="last_name" placeholder="Last name" required="">
+                                </div>
+                            </div>
+                            <div class="single">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" placeholder="you@company.com" required="">
+                            </div>
+                            <div class="single">
+                                <label for="headline">Headline (Optional)</label>
+                                <input type="email" id="email" name="headline" placeholder="Job Headline" required="">
+                            </div>
+                            <div class="single">
+                                <label for="Location">Current Location (Optional)</label>
+                                <input type="email" id="email" name="Location" placeholder="Your Location" required="">
+                            </div>
+                            <div class="single">
+                                <label for="phone">Phone *</label>
+                                <input type="text" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                            <div class="single">
+                                <label for="message">Summary (Optional)</label>
+                                <textarea id="message" name="message" placeholder="Leave a Summary"
+                                    required=""></textarea>
+                            </div>
+                            <label class="filelabel">
+                                <i class="fa fa-paperclip">
+                                </i>
+                                <span class="title">
+                                    Upload Your Cv (Required)
+                                </span>
+                                <input class="FileUpload1" id="FileInput" name="booking_attachment" type="file" />
+                            </label>
+                            <button type="submit" class="rts-btn btn-primary">Apply Now
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"
+                                    fill="none"
+                                    data-inject-url="http://localhost:3000/assets/images/service/icons/13.svg"
+                                    class="injectable">
+                                    <path
+                                        d="M9.3335 22.6667L22.6668 9.33337M22.6668 9.33337H9.3335M22.6668 9.33337V22.6667"
+                                        stroke="#999999" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round"></path>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- apply form here -->
+    @@include('elements/footer-one.html')
+    @@include('scripts.html')
+</body>
+
+</html>
